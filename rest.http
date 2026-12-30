@@ -1,0 +1,6 @@
+@rootUrl = http://localhost:3000/
+
+#API List
+
+### check server status
+GET {{rootUrl}}
